@@ -18,6 +18,7 @@ sideStash is a Windows app that keeps your desktop clear. Tuck apps, files and f
 
 - **Move to sideStash** in the right-click menu of desktop icons
 - Open it by clicking a paper clip, or just by hovering
+- Secret spot: no paper clip, and it only opens when you hold a key you choose, such as Ctrl, and click
 - Choose any corners or sides of the screen
 - Right-click inside the stash to add an app, note, folder, or a shortcut to a file, folder or website
 - Drag items in, out, or into a new order
