@@ -12,7 +12,7 @@ Developed by **DorfWorks**
 
 sideStash is a Windows app that keeps your desktop clear. Tuck apps, files and folders away under the corner of your screen. Click the yellow paper clip and the desktop folds back to show them.
 
-<img width="420" alt="The desktop folded back to show stashed files and apps" src="images/screenshot.png" />
+<img width="369" alt="The desktop folded back to show stashed files and apps" src="images/screenshot.png" /> <img width="432" alt="The sideStash settings window" src="images/settings.png" />
 
 ## Core Features
 
@@ -38,8 +38,6 @@ sideStash is a Windows app that keeps your desktop clear. Tuck apps, files and f
 3. Click an item to open it. To put it back on the desktop, drag it out, or right-click it and choose **Move back to desktop**.
 
 To change where and how it opens, double-click the sideStash icon in the system tray.
-
-<img width="480" alt="The sideStash settings window" src="images/settings.png" />
 
 ## Project Details
 
