@@ -6,7 +6,7 @@
 
 Developed by **DorfWorks**
 
-**100% free. No data collection.**
+**100% free. No ads, no accounts, no tracking, no data collection.**
 
 ## About
 
@@ -19,10 +19,14 @@ Sidestash is a Windows app that keeps your desktop clear. Tuck apps, files and f
 - **Move to Sidestash** in the right-click menu of desktop icons
 - Open it by clicking a paper clip, or just by hovering
 - Choose any corners or sides of the screen
+- Right-click inside the stash to add an app, note, folder, or a shortcut to a file, folder or website
 - Drag items in, out, or into a new order
+- Delete items to the Recycle Bin
 - Closes by itself when your mouse leaves
 - Set how fast it folds, with a preview
-- Works on every display
+- Private stash: ask for a password to open the stash and its settings
+- Choose how long to hover before it opens
+- Fits any resolution, scaling or screen shape, on every display
 - Update check at launch
 - Light and dark themes that can match Windows
 
@@ -55,7 +59,7 @@ If you try it on a version that hasn't been tested, please share how it went in 
 
 ## Privacy
 
-Sidestash does not collect any data. Your files and settings stay on your PC.
+Sidestash does not collect any data and does not call home. Your files, settings and password stay on your PC.
 
 It only goes online to check GitHub for a newer version at launch, and you can turn that off in the app.
 
@@ -79,7 +83,9 @@ Only download Sidestash from this repository's [Releases](https://github.com/Dor
 
 ## Good to Know
 
-- **Your files are really moved.** They are kept in a normal folder called `Sidestash` in your user folder, so you can always get to them.
+- **Your files are really moved.** They are kept in a normal folder called `Sidestash` in your user folder.
+- **A private stash keeps casual snoopers out, but it is not encryption.** While it is locked, the folder can't be opened in File Explorer either. Someone who knows Windows well and uses your account could still get around it, so don't rely on it for highly sensitive files.
+- **A forgotten password can't be recovered.** Your files stay where they are.
 - **Uninstalling never deletes your files.** You can have them put back on the desktop.
 - **Windows 11** puts added menu items under **Show more options**. Sidestash has a setting for the classic menu, which shows them right away.
 - **Icons shared by every user** of the PC need administrator permission to move.
